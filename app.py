@@ -9,7 +9,7 @@ CORS(app)
 conn = psycopg.connect(
     dbname="global_trust_bank",
     user="postgres",
-    password="Deepak@123",
+    password="your_password",
     host="localhost",
     port="5432"
 )
