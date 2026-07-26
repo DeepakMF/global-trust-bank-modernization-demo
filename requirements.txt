@@ -1,0 +1,8 @@
+Flask==3.1.1
+Flask-Cors==6.0.1
+psycopg2-binary==2.9.10
+
+What each package is used for
+Flask -> Web framework used to build the REST API
+Flask-Cors -> Enables Cross-Origin Resource Sharing (CORS) so the HTML page can communicate with the Flask API
+psycopg2-binary -> PostgreSQL database driver for Python

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Trust Bank</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+            <h1>🏦 Global Trust Bank</h1>
+            <h2>Customer Balance Enquiry</h2>
+        </div>
+
+        <!-- Search Form -->
+        <div class="search-section">
+
+            <form onsubmit="searchAccount(); return false;">
+
+                <label for="accountNo">Account Number</label>
+
+                <input
+                    type="number"
+                    id="accountNo"
+                    placeholder="Enter Account Number"
+                    required>
+
+                <button type="submit">Search</button>
+
+            </form>
+
+        </div>
+
+        <!-- Status Message -->
+        <div id="statusMessage" class="status-message"></div>
+
+        <!-- Customer Details -->
+        <div class="result-section">
+
+            <div class="result-row">
+                <div class="result-label">Customer Name</div>
+                <div class="result-value" id="customerName"></div>
+            </div>
+
+            <div class="result-row">
+                <div class="result-label">Account Type</div>
+                <div class="result-value" id="accountType"></div>
+            </div>
+
+            <div class="result-row">
+                <div class="result-label">Balance</div>
+                <div class="result-value" id="balance"></div>
+            </div>
+
+            <div class="result-row">
+                <div class="result-label">Branch Code</div>
+                <div class="result-value" id="branchCode"></div>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            PostgreSQL Modernization Demo • Global Trust Bank
+        </div>
+
+    </div>
+
+    <!-- JavaScript should always be loaded at the end -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
